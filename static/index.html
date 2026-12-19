@@ -254,10 +254,11 @@
             </div>
           </div>
           <div class="report-table-wrap">
-            <table class="data-table">
-              <thead><tr><th>时间</th><th>预警级别</th><th>人数</th><th>进/出流量</th><th>复核状态</th><th>备注</th></tr></thead>
+            <table class="data-table" id="report-table">
+              <thead><tr><th data-sort-key="stamp">时间</th><th data-sort-key="kind">预警级别</th><th data-sort-key="count">人数</th><th data-sort-key="flow">进/出流量</th><th data-sort-key="state">复核状态</th><th data-sort-key="note">备注</th></tr></thead>
               <tbody id="report-tbody"></tbody>
             </table>
+            <div class="table-pager" id="report-pager" hidden></div>
           </div>
         </div>
       </section>
